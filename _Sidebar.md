@@ -18,3 +18,5 @@
 * [APIs](Guide-Learning-API)
 * [Logging](Guide-Learning-Logging)
 * [Regex](Guide-Learning-Regex)
+
+## [Additional Resources](home#additional-resources)
